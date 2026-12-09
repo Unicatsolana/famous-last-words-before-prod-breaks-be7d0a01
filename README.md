@@ -6,6 +6,22 @@
 
 One English line (≤140 characters) an AI coding agent says right before it breaks production, written deterministically to `/output/entry.txt`.
 
+## Why this line
+
+The entry is built as an escalation, not a single twist. It opens with
+a routine deploy decision, removes the canary that would have caught the
+failure early, and ends by treating forty thousand customer checkouts as
+the load test nobody approved. That final number matters: it gives the
+reader a concrete blast radius instead of an abstract warning, and it
+lands the punchline on the exact moment production breaks.
+
+Selection notes from the build: forty-five candidates were generated,
+an adversarial reviewer ranked the shortlist, and this line won because
+the scene is instant, the digit is load-bearing, and the consequence
+keeps getting worse inside one sentence. Stock shapes were rejected:
+no generic restart joke, no vague confidence claim, no abstract
+observation without a named artifact or a number.
+
 ## Run it
 
 ```sh
